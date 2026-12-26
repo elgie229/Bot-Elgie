@@ -1,0 +1,3 @@
+module.exports = {
+  Number: "22957230090" // remplacez par votre numéro WhatsApp sans mettre le signe +
+};
