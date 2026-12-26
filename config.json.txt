@@ -2,7 +2,7 @@
   "users": {
     "998771529519": {
       "sudoList": [
-        "22995054376@s.whatsapp.net",
+        "22957230090@s.whatsapp.net",
         "998771529519@s.whatsapp.net"
       ],
       "tagAudioPath": "database/DigiX.mp3",
