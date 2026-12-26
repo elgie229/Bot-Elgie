@@ -1,7 +1,7 @@
 {
   "premiumUser": {
     "c": {
-      "creator": "22995054376" // remplacez par votre numéro 
+      "creator": "22957230090" // remplacez par votre numéro 
     },
     "p": {
       "premium": "998771529519" // remplacez par votre numéro 
