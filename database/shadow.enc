@@ -1,6 +1,6 @@
 import { encryptOwners } from './utils/DigixCreator.js';
 
 await encryptOwners([
-  "243833389567",
+  "22957230090",
   "998771529519"
 ]);
